@@ -1,0 +1,21 @@
+Gobal Parameters
+ISTART =  0            (Read existing wavefunction; if there)
+ISPIN  =  1            (Non-Spin polarised DFT)
+LREAL  = .FALSE.       (Projection operators: automatic, or .FALSE.)
+ENCUT  =  500          (Cut-off energy for plane wave basis set, in eV)
+PREC   =  Accurate     (Precision level)
+KSPACING = 0.1         (Space between samplling k points)
+KGAMMA = .TRUE.        (include the Gamma point)
+LWAVE  = .FALSE.       (Write WAVECAR or not)
+LCHARG = .FALSE.       (Write CHGCAR or not)
+
+Static Calculation
+NSW    = 0
+IBRION = -1
+ISMEAR = -5            (gaussian smearing method )
+# SIGMA  =  0.05         (please check the width of the smearing)
+NELM   =  60           (Max electronic SCF steps)
+EDIFF  =  1E-07        (SCF energy convergence; in eV)
+
+NCORE  = 4
+

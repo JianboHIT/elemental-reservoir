@@ -1,0 +1,125 @@
+ running   16 mpi-ranks, on    1 nodes
+ distrk:  each k-point on   16 cores,    1 groups
+ distr:  one band on    4 cores,    4 groups
+ vasp.6.4.1 05Apr23 (build Dec 19 2024 10:26:32) complex                        
+  
+ POSCAR found type information on POSCAR Na
+ POSCAR found :  1 types and       1 ions
+ scaLAPACK will be used
+ -----------------------------------------------------------------------------
+|                                                                             |
+|               ----> ADVICE to this user running VASP <----                  |
+|                                                                             |
+|     You have a (more or less) 'small supercell' and for smaller cells       |
+|     it is recommended to use the reciprocal-space projection scheme!        |
+|     The real-space optimization is not efficient for small cells and it     |
+|     is also less accurate ...                                               |
+|     Therefore, set LREAL=.FALSE. in the INCAR file.                         |
+|                                                                             |
+ -----------------------------------------------------------------------------
+
+ LDA part: xc-table for Pade appr. of Perdew
+ POSCAR found type information on POSCAR Na
+ POSCAR found :  1 types and       1 ions
+ -----------------------------------------------------------------------------
+|                                                                             |
+|           W    W    AA    RRRRR   N    N  II  N    N   GGGG   !!!           |
+|           W    W   A  A   R    R  NN   N  II  NN   N  G    G  !!!           |
+|           W    W  A    A  R    R  N N  N  II  N N  N  G       !!!           |
+|           W WW W  AAAAAA  RRRRR   N  N N  II  N  N N  G  GGG   !            |
+|           WW  WW  A    A  R   R   N   NN  II  N   NN  G    G                |
+|           W    W  A    A  R    R  N    N  II  N    N   GGGG   !!!           |
+|                                                                             |
+|     The requested file  could not be found or opened for reading            |
+|     k-point information. Automatic k-point generation is used as a          |
+|     fallback, which may lead to unwanted results.                           |
+|                                                                             |
+ -----------------------------------------------------------------------------
+
+ POSCAR, INCAR and KPOINTS ok, starting setup
+ FFT: planning ... GRIDC
+ FFT: planning ... GRID_SOFT
+ FFT: planning ... GRID
+ WAVECAR not read
+ entering main loop
+       N       E                     dE             d eps       ncg     rms          rms(c)
+DAV:   1     0.158670698670E+02    0.15867E+02   -0.39480E+03  5256   0.732E+02
+DAV:   2    -0.106635001346E+01   -0.16933E+02   -0.16923E+02  5736   0.110E+02
+DAV:   3    -0.130004503908E+01   -0.23370E+00   -0.23369E+00  6944   0.183E+01
+DAV:   4    -0.130144607873E+01   -0.14010E-02   -0.14010E-02  7104   0.120E+00
+DAV:   5    -0.130145374001E+01   -0.76613E-05   -0.76612E-05  7232   0.695E-02    0.216E-01
+DAV:   6    -0.130078266704E+01    0.67107E-03   -0.57793E-04  6368   0.336E-01    0.143E-01
+DAV:   7    -0.130031961496E+01    0.46305E-03   -0.11211E-03  5808   0.400E-01    0.168E-02
+DAV:   8    -0.130031442546E+01    0.51895E-05   -0.45169E-05  6872   0.134E-01    0.215E-03
+DAV:   9    -0.130031446606E+01   -0.40607E-07   -0.19883E-07  6672   0.543E-03    0.946E-04
+DAV:  10    -0.130031428705E+01    0.17901E-06   -0.87522E-08  6488   0.482E-03    0.929E-05
+DAV:  11    -0.130031430528E+01   -0.18223E-07   -0.56426E-10  3440   0.239E-04    0.121E-05
+DAV:  12    -0.130031430811E+01   -0.28347E-08   -0.43554E-11  3104   0.895E-05
+   1 F= -.13003143E+01 E0= -.13000375E+01  d E =-.130031E+01
+ curvature:   0.00 expect dE= 0.000E+00 dE for cont linesearch  0.000E+00
+ trial: gam= 0.00000 g(F)=  0.345E-61 g(S)=  0.641E-02 ort = 0.000E+00 (trialstep = 0.100E+01)
+ search vector abs. value=  0.641E-02
+ bond charge predicted
+       N       E                     dE             d eps       ncg     rms          rms(c)
+DAV:   1    -0.134120817988E+01   -0.40894E-01   -0.12009E+00  5248   0.223E+01    0.129E+00
+DAV:   2    -0.131486193703E+01    0.26346E-01   -0.31020E-02  5264   0.335E+00    0.655E-01
+DAV:   3    -0.130625895317E+01    0.86030E-02   -0.15983E-02  5272   0.232E+00    0.602E-02
+DAV:   4    -0.130566999069E+01    0.58896E-03   -0.66272E-04  5552   0.528E-01    0.673E-03
+DAV:   5    -0.130566730731E+01    0.26834E-05   -0.23885E-06  6848   0.229E-02    0.216E-03
+DAV:   6    -0.130566545127E+01    0.18560E-05   -0.18808E-06  5616   0.293E-02    0.148E-04
+DAV:   7    -0.130566543735E+01    0.13920E-07   -0.13065E-08  4848   0.200E-03    0.129E-04
+DAV:   8    -0.130566543823E+01   -0.87857E-09   -0.26781E-09  2888   0.106E-03
+   2 F= -.13056654E+01 E0= -.13053853E+01  d E =-.535113E-02
+ trial-energy change:   -0.005351  1 .order   -0.005387   -0.006413   -0.004361
+ step:   3.1244(harm=  3.1244)  dis= 0.00000  next Energy=    -1.310333 (dE=-0.100E-01)
+ bond charge predicted
+       N       E                     dE             d eps       ncg     rms          rms(c)
+DAV:   1    -0.146466898101E+01   -0.15900E+00   -0.53864E+00  5248   0.481E+01    0.268E+00
+DAV:   2    -0.135083152291E+01    0.11384E+00   -0.12918E-01  5272   0.678E+00    0.136E+00
+DAV:   3    -0.131314146941E+01    0.37690E-01   -0.71767E-02  5272   0.487E+00    0.114E-01
+DAV:   4    -0.131059770019E+01    0.25438E-02   -0.34568E-03  5408   0.119E+00    0.177E-02
+DAV:   5    -0.131058912659E+01    0.85736E-05   -0.33911E-05  6704   0.101E-01    0.486E-03
+DAV:   6    -0.131058085847E+01    0.82681E-05   -0.85914E-06  5496   0.623E-02    0.325E-04
+DAV:   7    -0.131058077357E+01    0.84897E-07   -0.15116E-07  7040   0.701E-03    0.310E-04
+DAV:   8    -0.131058076853E+01    0.50381E-08   -0.13714E-08  3288   0.239E-03
+   3 F= -.13105808E+01 E0= -.13102934E+01  d E =-.102665E-01
+ curvature:  -1.56 expect dE=-0.428E-04 dE for cont linesearch -0.428E-04
+ ZBRENT: extrapolating
+ opt :   3.3502  next Energy=    -1.310628 (dE=-0.103E-01)
+ bond charge predicted
+       N       E                     dE             d eps       ncg     rms          rms(c)
+DAV:   1    -0.131235694951E+01   -0.17762E-02   -0.56919E-02  5248   0.474E+00    0.286E-01
+DAV:   2    -0.131107180852E+01    0.12851E-02   -0.15476E-03  5272   0.743E-01    0.144E-01
+DAV:   3    -0.131065814415E+01    0.41366E-03   -0.75923E-04  5272   0.502E-01    0.141E-02
+DAV:   4    -0.131062899874E+01    0.29145E-04   -0.28272E-05  5512   0.109E-01    0.125E-03
+DAV:   5    -0.131062877089E+01    0.22785E-06   -0.65171E-08  6560   0.387E-03    0.454E-04
+DAV:   6    -0.131062866577E+01    0.10512E-06   -0.66305E-08  5584   0.545E-03    0.360E-05
+DAV:   7    -0.131062866477E+01    0.99556E-09   -0.69132E-10  2776   0.487E-04
+   4 F= -.13106287E+01 E0= -.13103406E+01  d E =-.103144E-01
+ curvature:  -1.73 expect dE=-0.341E-06 dE for cont linesearch -0.341E-06
+ ZBRENT: extrapolating
+ opt :   3.3713  next Energy=    -1.310629 (dE=-0.103E-01)
+ bond charge predicted
+       N       E                     dE             d eps       ncg     rms          rms(c)
+DAV:   1    -0.131064388752E+01   -0.15222E-04   -0.49370E-04  5248   0.439E-01    0.268E-02
+DAV:   2    -0.131063260018E+01    0.11287E-04   -0.13621E-05  5280   0.697E-02    0.135E-02
+DAV:   3    -0.131062907029E+01    0.35299E-05   -0.65890E-06  5288   0.468E-02    0.134E-03
+DAV:   4    -0.131062876432E+01    0.30597E-06   -0.23867E-07  5544   0.998E-03    0.112E-04
+DAV:   5    -0.131062875818E+01    0.61395E-08   -0.52849E-10  2744   0.423E-04
+   5 F= -.13106288E+01 E0= -.13103406E+01  d E =-.103145E-01
+ curvature:  -1.89 expect dE=-0.343E-06 dE for cont linesearch -0.343E-06
+ ZBRENT: bracketing found
+ ZBRENT: interpolating
+ opt :   3.3610  next Energy=    -1.310629 (dE=-0.103E-01)
+ bond charge predicted
+       N       E                     dE             d eps       ncg     rms          rms(c)
+DAV:   1    -0.131063241693E+01   -0.36526E-05   -0.11825E-04  5248   0.215E-01    0.131E-02
+DAV:   2    -0.131062974343E+01    0.26735E-05   -0.32798E-06  5272   0.342E-02    0.662E-03
+DAV:   3    -0.131062883300E+01    0.91043E-06   -0.15831E-06  5288   0.229E-02    0.658E-04
+DAV:   4    -0.131062880072E+01    0.32280E-07   -0.57027E-08  5448   0.488E-03    0.548E-05
+DAV:   5    -0.131062880239E+01   -0.16685E-08   -0.13174E-10  2664   0.215E-04
+   6 F= -.13106288E+01 E0= -.13103407E+01  d E =-.103145E-01
+ curvature:  -0.97 expect dE=-0.426E-07 dE for cont linesearch -0.426E-07
+ trial: gam=-0.00261 g(F)=  0.877E-62 g(S)=  0.439E-07 ort = 0.168E-04 (trialstep = 0.147E+01)
+ search vector abs. value=  0.100E-09
+ reached required accuracy - stopping structural energy minimisation
