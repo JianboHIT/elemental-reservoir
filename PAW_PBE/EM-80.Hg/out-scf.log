@@ -1,0 +1,63 @@
+ running   16 mpi-ranks, on    1 nodes
+ distrk:  each k-point on   16 cores,    1 groups
+ distr:  one band on    4 cores,    4 groups
+ vasp.6.4.1 05Apr23 (build Dec 19 2024 10:26:32) complex                        
+  
+ POSCAR found type information on POSCAR Hg
+ POSCAR found :  1 types and       1 ions
+ scaLAPACK will be used
+ LDA part: xc-table for Pade appr. of Perdew
+ POSCAR found type information on POSCAR Hg
+ POSCAR found :  1 types and       1 ions
+ -----------------------------------------------------------------------------
+|                                                                             |
+|           W    W    AA    RRRRR   N    N  II  N    N   GGGG   !!!           |
+|           W    W   A  A   R    R  NN   N  II  NN   N  G    G  !!!           |
+|           W    W  A    A  R    R  N N  N  II  N N  N  G       !!!           |
+|           W WW W  AAAAAA  RRRRR   N  N N  II  N  N N  G  GGG   !            |
+|           WW  WW  A    A  R   R   N   NN  II  N   NN  G    G                |
+|           W    W  A    A  R    R  N    N  II  N    N   GGGG   !!!           |
+|                                                                             |
+|     The requested file  could not be found or opened for reading            |
+|     k-point information. Automatic k-point generation is used as a          |
+|     fallback, which may lead to unwanted results.                           |
+|                                                                             |
+ -----------------------------------------------------------------------------
+
+ POSCAR, INCAR and KPOINTS ok, starting setup
+ FFT: planning ... GRIDC
+ FFT: planning ... GRID_SOFT
+ FFT: planning ... GRID
+ WAVECAR not read
+ entering main loop
+       N       E                     dE             d eps       ncg     rms          rms(c)
+DAV:   1     0.709421196538E+02    0.70942E+02   -0.61979E+03 22544   0.897E+02
+DAV:   2     0.111536437809E+01   -0.69827E+02   -0.66069E+02 23376   0.218E+02
+DAV:   3    -0.186305610430E+00   -0.13017E+01   -0.13011E+01 25676   0.332E+01
+DAV:   4    -0.187780062014E+00   -0.14745E-02   -0.14743E-02 23408   0.119E+00
+DAV:   5    -0.187782836517E+00   -0.27745E-05   -0.27739E-05 25420   0.479E-02    0.227E+00
+DAV:   6    -0.165685452178E+00    0.22097E-01   -0.57020E-02 25352   0.262E+00    0.181E+00
+DAV:   7    -0.164390116915E+00    0.12953E-02   -0.71423E-03 25308   0.784E-01    0.879E-01
+DAV:   8    -0.164555649860E+00   -0.16553E-03   -0.77402E-04 23404   0.325E-01    0.279E-02
+DAV:   9    -0.164588045901E+00   -0.32396E-04   -0.14657E-05 23928   0.338E-02    0.837E-03
+DAV:  10    -0.164603681630E+00   -0.15636E-04   -0.70648E-06 22592   0.248E-02    0.109E-03
+DAV:  11    -0.164604322202E+00   -0.64057E-06   -0.90296E-08 24492   0.202E-03    0.115E-03
+DAV:  12    -0.164604183558E+00    0.13864E-06   -0.63263E-09 12244   0.767E-04    0.145E-04
+DAV:  13    -0.164604178819E+00    0.47389E-08   -0.28191E-10 11076   0.160E-04
+   1 F= -.16460418E+00 E0= -.16460418E+00  d E =0.000000E+00
+ -----------------------------------------------------------------------------
+|                                                                             |
+|           W    W    AA    RRRRR   N    N  II  N    N   GGGG   !!!           |
+|           W    W   A  A   R    R  NN   N  II  NN   N  G    G  !!!           |
+|           W    W  A    A  R    R  N N  N  II  N N  N  G       !!!           |
+|           W WW W  AAAAAA  RRRRR   N  N N  II  N  N N  G  GGG   !            |
+|           WW  WW  A    A  R   R   N   NN  II  N   NN  G    G                |
+|           W    W  A    A  R    R  N    N  II  N    N   GGGG   !!!           |
+|                                                                             |
+|     Tetrahedron method does not include variations of the Fermi             |
+|     occupations, so forces and stress will be inaccurate. We suggest        |
+|     using a different smearing scheme ISMEAR = 1 or 2 for metals in         |
+|     relaxations.                                                            |
+|                                                                             |
+ -----------------------------------------------------------------------------
+
