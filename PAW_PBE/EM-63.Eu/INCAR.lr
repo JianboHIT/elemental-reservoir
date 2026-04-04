@@ -1,0 +1,22 @@
+Gobal Parameters
+ISTART =  0            (Read existing wavefunction; if there)
+ISPIN  =  1            (Non-Spin polarised DFT)
+LREAL  =  Auto         (Projection operators: automatic, or .FALSE.)
+ENCUT  =  500          (Cut-off energy for plane wave basis set, in eV)
+PREC   =  Accurate     (Precision level)
+KSPACING = 0.1         (Space between samplling k points)
+KGAMMA = .TRUE.        (include the Gamma point)
+LWAVE  = .FALSE.       (Write WAVECAR or not)
+LCHARG = .FALSE.       (Write CHGCAR or not)
+
+Lattice Relaxation
+NSW    =  80           (number of ionic steps)
+ISMEAR =  0            (gaussian smearing method )
+SIGMA  =  0.05         (please check the width of the smearing)
+IBRION =  2            (Algorithm: 0-MD; 1-Quasi-New; 2-CG)
+ISIF   =  3            (optimize atomic coordinates and lattice parameters)
+EDIFF  =  1E-08        (SCF energy convergence; in eV)
+EDIFFG =  1E-07        (Ionic convergence; eV/AA)
+
+NCORE  = 4
+  

@@ -1,0 +1,64 @@
+ running   16 mpi-ranks, on    1 nodes
+ distrk:  each k-point on   16 cores,    1 groups
+ distr:  one band on    4 cores,    4 groups
+ vasp.6.4.1 05Apr23 (build Dec 19 2024 10:26:32) complex                        
+  
+ POSCAR found type information on POSCAR Pm
+ POSCAR found :  1 types and       4 ions
+ scaLAPACK will be used
+ LDA part: xc-table for Pade appr. of Perdew
+ POSCAR found type information on POSCAR Pm
+ POSCAR found :  1 types and       4 ions
+ -----------------------------------------------------------------------------
+|                                                                             |
+|           W    W    AA    RRRRR   N    N  II  N    N   GGGG   !!!           |
+|           W    W   A  A   R    R  NN   N  II  NN   N  G    G  !!!           |
+|           W    W  A    A  R    R  N N  N  II  N N  N  G       !!!           |
+|           W WW W  AAAAAA  RRRRR   N  N N  II  N  N N  G  GGG   !            |
+|           WW  WW  A    A  R   R   N   NN  II  N   NN  G    G                |
+|           W    W  A    A  R    R  N    N  II  N    N   GGGG   !!!           |
+|                                                                             |
+|     The requested file  could not be found or opened for reading            |
+|     k-point information. Automatic k-point generation is used as a          |
+|     fallback, which may lead to unwanted results.                           |
+|                                                                             |
+ -----------------------------------------------------------------------------
+
+ POSCAR, INCAR and KPOINTS ok, starting setup
+ FFT: planning ... GRIDC
+ FFT: planning ... GRID_SOFT
+ FFT: planning ... GRID
+ WAVECAR not read
+ entering main loop
+       N       E                     dE             d eps       ncg     rms          rms(c)
+DAV:   1     0.242786510569E+03    0.24279E+03   -0.21393E+04  9856   0.138E+03
+DAV:   2    -0.901206985098E+01   -0.25180E+03   -0.24776E+03 11144   0.324E+02
+DAV:   3    -0.185252958305E+02   -0.95132E+01   -0.91532E+01 13192   0.480E+01
+DAV:   4    -0.187460632546E+02   -0.22077E+00   -0.21568E+00 12836   0.689E+00
+DAV:   5    -0.187506584534E+02   -0.45952E-02   -0.45468E-02 12528   0.873E-01    0.339E+01
+DAV:   6    -0.187333369514E+02    0.17322E-01   -0.59153E-02 11724   0.134E+00    0.204E+01
+DAV:   7    -0.187405650563E+02   -0.72281E-02   -0.84104E-02 10880   0.160E+00    0.459E-01
+DAV:   8    -0.187392984826E+02    0.12666E-02   -0.60901E-03 12316   0.427E-01    0.266E-01
+DAV:   9    -0.187391472025E+02    0.15128E-03   -0.18671E-03 11632   0.238E-01    0.200E-01
+DAV:  10    -0.187391317787E+02    0.15424E-04   -0.71395E-05 13092   0.437E-02    0.262E-02
+DAV:  11    -0.187391275832E+02    0.41955E-05   -0.54535E-06 11920   0.128E-02    0.234E-02
+DAV:  12    -0.187391284405E+02   -0.85729E-06   -0.71349E-07 11144   0.504E-03    0.269E-03
+DAV:  13    -0.187391285987E+02   -0.15829E-06   -0.29944E-08  7084   0.103E-03    0.217E-03
+DAV:  14    -0.187391285362E+02    0.62515E-07   -0.75702E-09  6900   0.535E-04
+   1 F= -.18739129E+02 E0= -.18739129E+02  d E =0.000000E+00
+ -----------------------------------------------------------------------------
+|                                                                             |
+|           W    W    AA    RRRRR   N    N  II  N    N   GGGG   !!!           |
+|           W    W   A  A   R    R  NN   N  II  NN   N  G    G  !!!           |
+|           W    W  A    A  R    R  N N  N  II  N N  N  G       !!!           |
+|           W WW W  AAAAAA  RRRRR   N  N N  II  N  N N  G  GGG   !            |
+|           WW  WW  A    A  R   R   N   NN  II  N   NN  G    G                |
+|           W    W  A    A  R    R  N    N  II  N    N   GGGG   !!!           |
+|                                                                             |
+|     Tetrahedron method does not include variations of the Fermi             |
+|     occupations, so forces and stress will be inaccurate. We suggest        |
+|     using a different smearing scheme ISMEAR = 1 or 2 for metals in         |
+|     relaxations.                                                            |
+|                                                                             |
+ -----------------------------------------------------------------------------
+
